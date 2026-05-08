@@ -3,3 +3,4 @@
 - 2026-04-28: Wrote down one open question about configuration defaults.
 - 2026-05-05: Noted that the examples could use one more short walkthrough.
 - 2026-05-06: Did a quick read-through of the main entry points for context.
+- 2026-05-08: Looked at the file structure again and wrote down a simpler way to describe it.
