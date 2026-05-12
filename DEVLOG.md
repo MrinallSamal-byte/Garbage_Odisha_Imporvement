@@ -14,3 +14,4 @@
 - 2026-06-05: Small pause to sketch the next tweak on paper; details saved for later.
 - 2026-06-17: Kept things short today: just a review pass and a note for next time.
 - 2026-12-31: jotted down a reminder about naming consistency for later.
+- 2026-05-12: Revisited an old note and confirmed it is still relevant.
