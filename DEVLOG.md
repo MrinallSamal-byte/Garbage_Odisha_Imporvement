@@ -5,3 +5,4 @@
 - 2026-05-06: Did a quick read-through of the main entry points for context.
 - 2026-05-08: Looked at the file structure again and wrote down a simpler way to describe it.
 - 2026-05-09: Added a reminder to look at naming consistency in a future pass.
+- 2026-05-13: Short refamiliarisation pass after some time away from this project.
