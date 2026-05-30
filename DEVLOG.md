@@ -10,3 +10,4 @@
 - 2026-05-19: Kept the notes tight today; nothing major to report.
 - 2026-05-22: Reviewed the folder tree and confirmed the notes match what is actually there.
 - 2026-05-25: Jotted down two follow-up questions about the current structure.
+- 2026-05-30: Took a moment to plan the next small improvement instead of rushing in.
