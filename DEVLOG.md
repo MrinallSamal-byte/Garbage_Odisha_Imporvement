@@ -12,3 +12,4 @@
 - 2026-05-25: Jotted down two follow-up questions about the current structure.
 - 2026-05-30: Took a moment to plan the next small improvement instead of rushing in.
 - 2026-06-05: Small pause to sketch the next tweak on paper; details saved for later.
+- 2026-06-17: Kept things short today: just a review pass and a note for next time.
