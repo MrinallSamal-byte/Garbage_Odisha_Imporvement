@@ -16,3 +16,4 @@
 - 2026-12-31: jotted down a reminder about naming consistency for later.
 - 2026-05-12: Revisited an old note and confirmed it is still relevant.
 - 2026-07-05: Took a quick look at recent activity to decide what to do next.
+- 2026-07-10: Spent a moment listing what to verify before the next release.
