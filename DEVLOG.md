@@ -17,3 +17,4 @@
 - 2026-05-12: Revisited an old note and confirmed it is still relevant.
 - 2026-07-05: Took a quick look at recent activity to decide what to do next.
 - 2026-07-10: Spent a moment listing what to verify before the next release.
+- 2026-07-21: Small notes pass: jotted down a couple of spots where the docs could be clearer.
